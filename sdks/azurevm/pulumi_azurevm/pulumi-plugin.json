@@ -1,0 +1,10 @@
+{
+  "resource": true,
+  "name": "terraform-module",
+  "version": "0.1.8",
+  "parameterization": {
+    "name": "azurevm",
+    "version": "2.0.0",
+    "value": "ewogICJtb2R1bGUiOiAiQXp1cmUvdmlydHVhbC1tYWNoaW5lL2F6dXJlcm0iLAogICJ2ZXJzaW9uIjogIjIuMC4wIiwKICAicGFja2FnZU5hbWUiOiAiYXp1cmV2bSIKfQ=="
+  }
+}
