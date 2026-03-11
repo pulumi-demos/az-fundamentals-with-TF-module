@@ -1,0 +1,9 @@
+config:
+  az-fundamentals-demo:adminUsername: ytejigu
+  az-fundamentals-demo:osImage: Debian:debian-11:11:latest
+  az-fundamentals-demo:servicePort: "80"
+  az-fundamentals-demo:vmName: my-server
+  az-fundamentals-demo:vmSize: Standard_A1_v2
+  azure-native:location: WestUS2
+environment:
+  - azure-data/azure-base

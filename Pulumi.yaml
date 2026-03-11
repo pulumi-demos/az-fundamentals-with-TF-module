@@ -1,0 +1,29 @@
+name: az-fundamentals-with-tf-module
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+description: A Python program to deploy a virtual machine on Azure
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: vm-azure-python
+      team: team-ce
+      environment: dev
+      cost-center: Customer Engineering
+packages:
+  azurevm:
+    source: terraform-module
+    version: 0.1.8
+    parameters:
+      - Azure/virtual-machine/azurerm
+      - 2.0.0
+      - azurevm
+  vnet:
+    source: terraform-module
+    version: 0.1.8
+    parameters:
+      - Azure/avm-res-network-virtualnetwork/azurerm
+      - 0.8.1
+      - vnet
