@@ -60,7 +60,7 @@ vm = compute.VirtualMachine(
     hardware_profile=compute.HardwareProfileArgs(
         vm_size=vm_size,
     ),
-    location="westus2",
+    location="eastus2",
     os_profile=compute.OSProfileArgs(
         computer_name=vm_name,
         admin_username=admin_username,
@@ -129,7 +129,7 @@ tf_vm = azurevm.Module(
     # Required inputs
     name="tf-vm",
     resource_group_name=network_config.resource_group.name,
-    location="westus2",
+    location="eastus2",
     size=vm_size,
     image_os="linux",
     subnet_id=network_config.subnet.id,
