@@ -1,0 +1,10 @@
+{
+  "resource": true,
+  "name": "terraform-module",
+  "version": "0.1.8",
+  "parameterization": {
+    "name": "vnet",
+    "version": "0.8.1",
+    "value": "ewogICJtb2R1bGUiOiAiQXp1cmUvYXZtLXJlcy1uZXR3b3JrLXZpcnR1YWxuZXR3b3JrL2F6dXJlcm0iLAogICJ2ZXJzaW9uIjogIjAuOC4xIiwKICAicGFja2FnZU5hbWUiOiAidm5ldCIKfQ=="
+  }
+}
