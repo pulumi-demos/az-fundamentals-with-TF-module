@@ -77,7 +77,9 @@ class Network(pulumi.ComponentResource):
             opts=pulumi.ResourceOptions(parent=self)
         )
 
-        # Create a network interface with the virtual network, IP address, and security group
+        # Create a network interface with the virtual network and security group.
+        # No public IP is associated directly with the NIC to comply with the
+        # network-interface-no-public-ip policy (prohibit direct public exposure).
         self.network_interface = network.NetworkInterface(
             "network-interface",
             resource_group_name=self.resource_group.name,
@@ -90,9 +92,6 @@ class Network(pulumi.ComponentResource):
                     private_ip_allocation_method=network.IpAllocationMethod.DYNAMIC,
                     subnet=network.SubnetArgs(
                         id=self.subnet.id,
-                    ),
-                    public_ip_address=network.PublicIPAddressArgs(
-                        id=self.public_ip.id,
                     ),
                 ),
             ],

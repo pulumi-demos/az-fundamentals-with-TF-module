@@ -1,9 +1,9 @@
 config:
-  az-fundamentals-demo:adminUsername: ytejigu
-  az-fundamentals-demo:osImage: Debian:debian-11:11:latest
-  az-fundamentals-demo:servicePort: "80"
-  az-fundamentals-demo:vmName: my-server
-  az-fundamentals-demo:vmSize: Standard_A1_v2
+  azure-go-wth-tf-module:adminUsername: ytejigu
+  azure-go-wth-tf-module:osImage: Debian:debian-11:11:latest
+  azure-go-wth-tf-module:servicePort: "80"
+  azure-go-wth-tf-module:vmName: my-server
+  azure-go-wth-tf-module:vmSize: Standard_A1_v2
   azure-native:location: WestUS2
 environment:
   - azure-data/azure-base
