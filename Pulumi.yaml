@@ -1,4 +1,4 @@
-name: az-fundamentals-with-tf-module
+name: azure-go-wth-tf-module
 runtime:
   name: python
   options:
